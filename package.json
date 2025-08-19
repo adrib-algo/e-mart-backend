@@ -3,9 +3,12 @@
   "version": "1.0.0",
   "description": "e-commerce website",
   "main": "app.js",
+ 
   "scripts": {
+    "start": "node app.js",
     "dev": "nodemon app.js"
-  },
+  }
+,
   "author": "\"Adrib Das\"",
   "license": "ISC",
   "dependencies": {
