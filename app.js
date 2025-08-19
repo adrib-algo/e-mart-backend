@@ -7,11 +7,11 @@ dotenv.config()
 app.use(express.urlencoded({extended: true}))
 app.use(express.json())
 
-let buyerRoute = require('../e-mart/routs/buyer.route')
+let buyerRoute = require('./routs/buyer.route')
 app.use('/api/buyer',buyerRoute)
-let sellerRoute = require('../e-mart/routs/seller.route')
+let sellerRoute = require('./routs/seller.route')
 app.use('/api/seller',sellerRoute)
-let productroute = require('../e-mart/routs/productroute')
+let productroute = require('./routs/productroute')
 app.use('/api/product',productroute)
 
 
